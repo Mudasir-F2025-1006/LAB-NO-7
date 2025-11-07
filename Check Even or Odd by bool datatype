@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+bool checkEven (int n) {
+    if(n%2==0)
+    {
+        cout<<"The number is even" <<endl;
+        cout<<"True";
+        return true;
+    }
+        else 
+        {
+            cout<<"Number is Odd"<< endl;
+            cout<<"False";
+            return false;
+        }
+}
+    int main() {
+        int num;
+        cout<<" Enter Numnber:";
+        cin>>num;
+        bool c= checkEven (num);
+        return 0;
+    }
